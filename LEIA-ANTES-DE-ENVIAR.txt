@@ -1,0 +1,17 @@
+RENOVARE • BIBLIOTECA MINI BAND — PACOTE PARA GITHUB PAGES
+
+ESTRUTURA DO PACOTE
+- index.html
+- assets/exercises/ (51 arquivos GIF)
+
+COMO PUBLICAR
+1. Extraia este ZIP no computador.
+2. No repositório GitHub, substitua o index.html existente pelo novo index.html.
+3. Envie a pasta assets/exercises com todos os 51 GIFs, preservando exatamente essa estrutura na raiz do repositório.
+4. Faça Commit changes e aguarde o GitHub Pages concluir a publicação.
+5. Abra o site e pressione Ctrl+F5 para atualizar sem usar o cache.
+
+IMPORTANTE
+O site e os caminhos foram conferidos: 51 fichas correspondem a 51 arquivos GIF animados (múltiplos quadros). Se a página mostrar o aviso de arquivo não carregado, a pasta assets não foi enviada para o local correto.
+
+As animações são desenhos/ilustrações estilizadas para apoio visual. Não são renderizações biomecânicas profissionais e não substituem orientação técnica presencial. Revise as instruções e adaptações antes de aplicar os exercícios aos alunos.
